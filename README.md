@@ -15,7 +15,7 @@ Developed an interactive sales dashboard using Microsoft Excel to analyze coffee
 7. Analyzed sales performance across categories, cities, months, and years.
 
 ## dashboard
-<href="https://github.com/sneha24345/data-analysis-dashboard/blob/main/dashboard%20img.png">dashboard</a>
+![Uploading dashboard img.png…](https://github.com/sneha24345/data-analysis-dashboard/blob/main/dashboard%20img.png)
 
 ## project insights
 
