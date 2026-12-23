@@ -3,7 +3,7 @@
 Developed an interactive sales dashboard using Microsoft Excel to analyze coffee shop performance. Performed data cleaning and analysis using Pivot Tables, Pivot Charts, Excel formulas, and Slicers. Analyzed revenue, profit, transactions, product categories, and sales trends to generate meaningful business insights.
 
 ## dataset used
-<href="https://github.com/sneha24345/data-analysis-dashboard/blob/main/Coffee%20Shop%20Sales%20Data...xlsx">dataset</a>
+<href="https://github.com/sneha24345/data-analysis-dashboard/blob/main/Coffee_Shop_Sales_Data...xlsx"></a>
 
 ## process data
 1. Collected the coffee shop sales dataset.
